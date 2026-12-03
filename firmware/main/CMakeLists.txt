@@ -1,0 +1,36 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "button/button.c"
+        "led/rgb_led.c"
+        "sensor/sensor.c"
+        "servo/servo.c"
+        "robot/robot.c"
+        "robot/states/robot_idle.c"
+        "robot/states/robot_scan.c"
+        "robot/states/robot_scan_finished.c"
+        "robot/states/robot_displacement.c"
+        "robot/control/robot_motion.c"
+        "telemetry/telemetry.c"
+
+    INCLUDE_DIRS
+        "."
+        "button"
+        "led"
+        "sensor"
+        "servo"
+        "robot"
+        "robot/states"
+        "robot/control"
+        "telemetry"
+
+    REQUIRES
+        spi_flash
+        freertos
+        esp_driver_gpio
+        esp_driver_ledc
+        esp_driver_i2c
+        esp_timer
+        pkolt__vl53l0x
+        led_strip
+)

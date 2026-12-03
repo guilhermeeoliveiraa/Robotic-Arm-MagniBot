@@ -1,0 +1,31 @@
+dependencies:
+  espressif/led_strip:
+    component_hash: 027f68f2b57b0dca1d68dff6cc1139d9093825aa808c2bc3ca42bb2ce530fce9
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.2'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 3.1.1
+  idf:
+    source:
+      type: idf
+    version: 6.1.1
+  pkolt/vl53l0x:
+    component_hash: 691a1bad67092302d699114ba943e5ee523f6ffbe708a69bb62c7583a74be622
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=6.0'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.0.0
+direct_dependencies:
+- espressif/led_strip
+- pkolt/vl53l0x
+manifest_hash: 750958708412365896eb5d531198aabc718823cab01789710fff63593abdb995
+target: esp32s3
+version: 3.0.0
