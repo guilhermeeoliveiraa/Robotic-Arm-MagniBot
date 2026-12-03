@@ -57,7 +57,7 @@ Compile o firmware do projeto utilizando a ESP-IDF:
 
 Conecte o ESP32-S3 ao computador e grave o firmware na placa:
 
-    idf.py -p COM3 flash
+    idf.py -p [PORTA_COM] flash
 
 Substitua `COM3` pela porta serial correspondente ao ESP32-S3.
 
